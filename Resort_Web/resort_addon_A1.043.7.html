@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resort Add-on - เวอร์ชั่น A1.043.7</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+    }
+    .container {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background-color: #1f2937;
+      border: 1px solid #374151;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background-color: #1d4ed8;
+      color: #fff;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin: 6px 0 10px;
+    }
+    .warning-box {
+      background-color: #450a0a;
+      border: 1px solid #dc2626;
+      border-radius: 12px;
+      padding: 16px;
+      color: #fecaca;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .warning-box h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #fca5a5;
+    }
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    input[type="text"] {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #4b5563;
+      background-color: #111827;
+      color: #fff;
+    }
+    button {
+      padding: 10px 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .btn-clear {
+      background-color: #374151;
+      color: #e5e7eb;
+    }
+    .btn-sub {
+      background-color: #dc2626;
+      color: #fff;
+      margin-top: 8px;
+    }
+    .contact-item {
+      background-color: #111827;
+      border: 1px solid #374151;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+    .btn-copy {
+      background-color: #374151;
+      color: #f3f4f6;
+      margin-top: 6px;
+      font-size: 12px;
+      padding: 6px 10px;
+    }
+    .agree-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.45;
+      margin-bottom: 12px;
+    }
+    .btn-download {
+      width: 100%;
+      padding: 12px;
+      background-color: #16a34a;
+      color: #fff;
+      font-size: 15px;
+    }
+    .btn-download:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #9ca3af;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- ส่วนที่ 1: หัวข้อและคำอธิบาย -->
+    <div class="card">
+      <h1 style="margin: 0; font-size: 22px;">Resort Add-on</h1>
+      <div class="badge">เวอร์ชั่นปัจจุบัน: A1.043.7 | เกม: v26.66, v26.62, v26.60</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #d1d5db;">
+        ศูนย์รวมแอดออนรีสอร์ตและพื้นที่พักผ่อนสำหรับ Minecraft — หากมีรีสอร์ตแพ็กที่เปิดให้ใช้งาน สามารถค้นหา กดดูรายละเอียด และตรวจเช็กวิธีเปิดใช้งานก่อนเข้าเล่นได้ในหน้าเดียว รองรับการอ้างอิงเวอร์ชั่นเกม v26.66, v26.62 และ v26.60
+      </p>
+    </div>
+
+    <!-- กล่องคำเตือนสีแดง: ระบุสิ่งที่ต้องเปิดและต้องทำ -->
+    <div class="warning-box">
+      <h2>⚠️ อ่านคำนี้ก่อนดาวน์โหลด MOD! (แจ้งเตือนชัดเจนแล้ว)</h2>
+      <p style="margin: 0 0 8px;">
+        MOD และงานในหน้านี้/เพจนี้ทำขึ้นจาก Script บนมือถือเป็นหลัก (ไม่มีม็อดคอมพิวเตอร์ และในอนาคตหากมีคอมพิวเตอร์จะแจ้งให้ทราบ)
+      </p>
+      <p style="margin: 0 0 8px;">
+        <strong>สิ่งที่ต้องเปิดและต้องทำก่อนเข้าเล่น:</strong> หากจะเล่น Minecraft และใช้ MOD นี้ ต้องเปิดสวิตช์/โหมดทดลอง (Experiments -&gt; Beta APIs) ในหน้าตั้งค่าโลกก่อนใช้งาน รวมถึงเปิดใช้งานแพ็ก/ตัวเลือกที่เกี่ยวข้องในโลกให้เรียบร้อย หากไม่เปิดก่อน ระบบอาจไม่ทำงานและไม่ได้รับเหรียญรางวัล
+      </p>
+      <p style="margin: 0 0 8px;">
+        สำหรับเรื่อง Xbox เมื่อเปิดสวิตช์และใช้งาน MOD นี้ ผู้เล่นจะไม่ได้รับความสำเร็จหรือเหรียญรางวัลใดๆ จาก Xbox ทั้งสิ้น (และไม่ได้รับอะไรจาก Xbox ในโหมดที่เปิดใช้งานนี้)
+      </p>
+      <p style="margin: 0;">
+        <strong>หมายเหตุ:</strong> ได้ระบุคำเตือนและวิธีตั้งค่าไว้อย่างชัดเจนบนหน้านี้แล้ว หากผู้เล่นข้ามไปเล่นและเข้าเล่นโดยไม่เปิดตั้งค่า จะกล่าวหาว่าแอดออนใช้งานไม่ได้ ไม่ได้
+      </p>
+    </div>
+
+    <!-- ส่วนที่ 2: ค้นหารีสอร์ตแพ็ก -->
+    <div class="card">
+      <h3 style="margin: 0; font-size: 16px;">ค้นหารีสอร์ตแพ็ก / Resource Pack</h3>
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="พิมพ์ชื่อรีสอร์ตแพ็กที่ต้องการค้นหา..." />
+        <button class="btn-clear" type="button" onclick="clearSearch()">ล้างคำค้นหา</button>
+      </div>
+      <div id="emptyState" style="margin-top: 12px; padding: 14px; background: #111827; border-radius: 8px; text-align: center;">
+        <div style="font-weight: 600; margin-bottom: 4px;">ยังไม่มีรีสอร์ตแพ็ก</div>
+        <div style="font-size: 13px; color: #9ca3af;">
+          ขณะนี้ยังไม่มีรีสอร์ตแพ็กในระบบ ตารางคะแนนดาราจะแสดงเฉพาะเมื่อกดเข้าไปในหน้าตัวรีสอร์ตแพ็กนั้นๆ เท่านั้นครับ
+        </div>
+      </div>
+    </div>
+
+    <!-- ส่วนที่ 3: Subscribe อัปเดต -->
+    <div class="card">
+      <h3 style="margin: 0 0 4px; font-size: 16px;">Subscribe อัปเดต Resort Add-on</h3>
+      <div style="font-size: 13px; color: #d1d5db;">ยอดสมาชิกปัจจุบัน: <span id="subCount">0</span> สมาชิก</div>
+      <button class="btn-sub" type="button" onclick="toggleSubscribe()">Subscribe</button>
+    </div>
+
+    <!-- ส่วนที่ 4: ช่องทางการติดต่อ + ยืนยันเงื่อนไขและดาวน์โหลด -->
+    <div class="card">
+      <h3 style="margin: 0 0 8px; font-size: 16px;">ช่องทางการติดต่อ</h3>
+      <div class="contact-item">
+        <div style="font-size: 12px; color: #9ca3af;">เพจสาธารณะ / Facebook</div>
+        <div style="font-weight: 600;">Odhvjcismx</div>
+        <button class="btn-copy" type="button" onclick="copyText('Odhvjcismx')">คัดลอกชื่อเพจ</button>
+      </div>
+      <div class="contact-item">
+        <div style="font-size: 12px; color: #9ca3af;">Messenger ส่วนตัว</div>
+        <div style="font-weight: 600;">Wutthipat Khejommol</div>
+        <button class="btn-copy" type="button" onclick="copyText('Wutthipat Khejommol')">คัดลอกชื่อ Messenger</button>
+      </div>
+
+      <hr style="border: none; border-top: 1px solid #374151; margin: 16px 0;" />
+
+      <label class="agree-row">
+        <input id="agreeCheck" type="checkbox" onchange="toggleDownloadBtn()" />
+        <span>
+          ฉันได้อ่านคำเตือนบนหน้านี้แล้ว และรับทราบว่าต้องเปิดสวิตช์/โหมดทดลอง (Experiments -&gt; Beta APIs) และตั้งค่าในหน้าโลกของ Minecraft ก่อนเข้าเล่น รวมถึงยังไม่ได้รับความสำเร็จหรือเหรียญรางวัลจาก Xbox
+        </span>
+      </label>
+      <button id="downloadBtn" class="btn-download" type="button" disabled onclick="alert('พร้อมดำเนินการดาวน์โหลด MOD เวอร์ชั่น A1.043.7 (รองรับ v26.66, v26.62, v26.60) — อย่าลืมเปิดโหมดทดลองในโลกก่อนเล่นครับ')">
+        ดาวน์โหลด MOD
+      </button>
+    </div>
+
+    <footer>
+      Resort Web · เวอร์ชั่น A1.043.7 · โหมดแสดงผลตามความพร้อมใช้งาน
+    </footer>
+  </div>
+
+  <script>
+    let subscribed = false;
+    let count = 0;
+
+    function clearSearch() {
+      document.getElementById("searchInput").value = "";
+    }
+
+    function toggleSubscribe() {
+      subscribed = !subscribed;
+      count = subscribed ? count + 1 : Math.max(0, count - 1);
+      document.getElementById("subCount").textContent = count;
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text);
+      }
+      alert("คัดลอกแล้ว: " + text);
+    }
+
+    function toggleDownloadBtn() {
+      const checked = document.getElementById("agreeCheck").checked;
+      document.getElementById("downloadBtn").disabled = !checked;
+    }
+  </script>
+</body>
+</html>
